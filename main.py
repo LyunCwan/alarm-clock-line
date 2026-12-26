@@ -3,7 +3,8 @@
 import os
 
 TEXT = "Shh — say I got up at 6:40, and tonight I swear I'll set you like I mean it."
-# gate: one line, 1-160 chars, spoken to the clock, specific bargain, deadpan
+# gate: one line, 1-160 chars, spoken to the clock; bargain = lie about 6:40
+# in exchange for setting it properly tonight, deadpan, no explanation
 
 
 def main() -> None:
